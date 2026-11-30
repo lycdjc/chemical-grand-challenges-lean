@@ -1,0 +1,5 @@
+CM and relative differential residuals = 0; relative cusp = 1/2
+T = (10 + 7*sqrt(pi))/(16 + 10*sqrt(pi)) = 0.664417600565 Ha
+W_ee = (2*sqrt(pi) + 4)/(8 + 5*sqrt(pi)) = 0.447443199247 Ha
+V_ext = (14 + 9*sqrt(pi))/(16 + 10*sqrt(pi)) = 0.888139200188 Ha
+F[n0] = (18 + 11*sqrt(pi))/(16 + 10*sqrt(pi)) = 1.11186079981 Ha
